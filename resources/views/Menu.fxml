@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gudang.controller.MenuController"
+      spacing="15" alignment="CENTER" prefWidth="300" prefHeight="200">
+
+    <Label text="Menu Utama" style="-fx-font-size:16px;"/>
+    <Button text="Manajemen Barang" onAction="#openBarang"/>
+    <Button text="Manajemen Supplier" onAction="#openSupplier"/>
+</VBox>

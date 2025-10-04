@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gudang.controller.SupplierController"
+      spacing="10" alignment="CENTER" style="-fx-padding:20;">
+
+    <Label text="Manajemen Supplier" style="-fx-font-size:18px;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Kode:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtKode" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Nama:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNama" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Alamat:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAlamat" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Telepon:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtTelepon" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Button text="Tambah" onAction="#handleTambah" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <TableView fx:id="tableSupplier" prefHeight="200" prefWidth="400">
+        <columns>
+            <TableColumn fx:id="colKode" text="Kode" prefWidth="100"/>
+            <TableColumn fx:id="colNama" text="Nama" prefWidth="100"/>
+            <TableColumn fx:id="colAlamat" text="Alamat" prefWidth="100"/>
+            <TableColumn fx:id="colTelepon" text="Telepon" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Edit" onAction="#handleEdit"/>
+        <Button text="Hapus" onAction="#handleHapus"/>
+    </HBox>
+
+    <Label fx:id="lblMessage" textFill="red"/>
+</VBox>

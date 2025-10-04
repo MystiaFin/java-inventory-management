@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gudang.controller.BarangController"
+      spacing="10" alignment="CENTER" style="-fx-padding:20;">
+
+    <Label text="Manajemen Barang" style="-fx-font-size:18px;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="txtNama" promptText="Nama Barang"/>
+        <TextField fx:id="txtJumlah" promptText="Jumlah"/>
+        <Button text="Tambah" onAction="#handleTambah"/>
+    </HBox>
+
+    <TableView fx:id="tableBarang" prefHeight="200" prefWidth="400">
+        <columns>
+            <TableColumn fx:id="colNama" text="Nama" prefWidth="200"/>
+            <TableColumn fx:id="colJumlah" text="Jumlah" prefWidth="200"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Edit" onAction="#handleEdit"/>
+        <Button text="Hapus" onAction="#handleHapus"/>
+    </HBox>
+
+    <Label fx:id="lblMessage" textFill="red"/>
+</VBox>
