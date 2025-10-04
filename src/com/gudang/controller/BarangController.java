@@ -4,7 +4,10 @@ import com.gudang.model.Barang;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
 import javafx.scene.control.*;
+import javafx.stage.Stage;
 
 public class BarangController {
 
@@ -85,6 +88,21 @@ public class BarangController {
     }
 
     @FXML
+    private void handleBack() {
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/views/Menu.fxml"));
+            Scene scene = new Scene(loader.load(), 300, 200);
+
+            Stage stage = (Stage) tableBarang.getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Menu Utama");
+            stage.show();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+    @FXML
     private void handleHapus() {
         Barang barang = tableBarang.getSelectionModel().getSelectedItem();
         if (barang != null) {
@@ -94,4 +112,5 @@ public class BarangController {
             lblMessage.setText("Pilih barang untuk dihapus!");
         }
     }
+
 }

@@ -38,6 +38,7 @@
     <HBox spacing="10" alignment="CENTER">
         <Button text="Edit" onAction="#handleEdit"/>
         <Button text="Hapus" onAction="#handleHapus"/>
+        <Button text="Kembali" onAction="#handleBack"/>
     </HBox>
 
     <Label fx:id="lblMessage" textFill="red"/>
